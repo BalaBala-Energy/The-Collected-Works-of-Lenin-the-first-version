@@ -8,4 +8,7 @@
 
 第一卷说明的苏联列全第四版第一页如下：
 
+<img width="642" height="331" alt="image" src="https://github.com/user-attachments/assets/3397f3b2-84b8-43b7-998f-94a4ec1a0381" />
+
+
 <img width="725" height="796" alt="image" src="https://github.com/user-attachments/assets/20c459fd-750a-4343-9fc0-a1ffc230fb39" />
